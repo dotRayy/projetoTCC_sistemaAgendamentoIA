@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Agendamentos - Beautiful Beauties</title>
+    <link rel="icon" type="image/x-icon" href="img/logo2.png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo.png" alt="Beautiful Beauties" class="logo">
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav>
+            <a href="index.html">Página Principal</a>
+            <a href="agendamentos.html">Agendamentos</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="login.html" id="auth-btn">Entre/Cadastre-se</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <div class="agendamentos-wrapper">
+
+            <aside class="calendar-section">
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <button id="prev-month">&lt;</button>
+                        <h3 id="month-year">Mês Ano</h3>
+                        <button id="next-month">&gt;</button>
+                    </div>
+                    <div class="calendar-days-names">
+                        <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
+                    </div>
+                    <div class="calendar-grid" id="calendar-grid"></div>
+                </div>
+            </aside>
+
+            <main class="appointments-section">
+
+                <div id="logged-out-view" class="auth-prompt hidden">
+                    <img src="img/logo2.png" alt="Logo" class="login-logo-small">
+                    <h2>Acesse sua conta</h2>
+                    <p>Para visualizar, editar ou cancelar seus agendamentos, você precisa estar conectada.</p>
+                    <a href="login.html" class="btn-primary">Fazer Login / Cadastrar-se</a>
+                </div>
+
+                <div id="logged-in-view" class="appointments-list hidden">
+                    <h2>Meus Agendamentos</h2>
+
+                    <div id="meus-agendamentos-container">
+                        <p>Carregando seus horários...</p>
+                    </div>
+
+                    <div class="new-appointment-container">
+                        <a href="criarAgendamento.html" class="btn-primary">+ Novo Agendamento</a>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <a href="https://wa.me/21999999999" class="whatsapp-float" target="_blank" title="Agende pelo WhatsApp">
+        <img src="img/whatsapp.png" alt="WhatsApp" class="icon-float">
+    </a>
+
+    <footer>
+
+        <div id="ai-chat-container" class="chat-container hidden">
+            <button id="chat-toggle-btn" class="chat-toggle-btn" title="Falar com a Consultora Virtual">
+                ✨ IA
+            </button>
+
+            <div id="chat-window" class="chat-window hidden">
+                <div class="chat-header">
+                    <h3>Consultora Virtual</h3>
+                    <button id="chat-close-btn" class="close-btn">&times;</button>
+                </div>
+                <div id="chat-messages" class="chat-messages">
+                    <div class="message system-msg">
+                        Olá! Sou a consultora inteligente do Beautiful Beauties. Analisando o seu perfil, como posso
+                        ajudar hoje?
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Digite sua dúvida...">
+                    <button id="chat-send-btn">Enviar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-content">
+            <div class="footer-section contact-info">
+                <h4>Fale Conosco</h4>
+                <p>WhatsApp: (22) 99999-9999</p>
+                <p>Endereço: Rua XXXXXXX, 00</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Navegação</h4>
+                <a href="index.html">Página Principal</a>
+                <a href="agendamentos.html">Agendamentos</a>
+                <a href="perfil.html">Perfil</a>
+            </div>
+            <div class="footer-section social-links">
+                <h4>Siga-nos</h4>
+                <div class="social-icons-footer">
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="img/instagram.png" alt="Instagram" class="footer-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="developer-credit">
+                Desenvolvido por: <a href="#" target="_blank">Rayan Duarte Borges</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

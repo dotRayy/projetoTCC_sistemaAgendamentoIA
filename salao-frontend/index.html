@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Beauties</title>
+    <link rel="icon" type="image/x-icon" href="img/logo2.png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo.png" alt="Beautiful Beauties" class="logo">
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav>
+            <a href="index.html">Página Principal</a>
+            <a href="agendamentos.html">Agendamentos</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="login.html" id="auth-btn">Entre/Cadastre-se</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <div class="banner"></div>
+
+        <div class="logo2-container">
+            <img src="img/logo2.png" alt="Selo Beautiful Beauties" class="logo2">
+        </div>
+
+        <div class="letter-content-container">
+            <div class="address-section">
+                <h2 class="title-content">Onde nos encontrar</h2>
+                <p>Rua XXXXXXX, 00<br>XXXXXXXXX<br>XXXXXX</p>
+            </div>
+            <div class="invitation-section">
+                <h2 class="title-content">Você é nossa Convidada!</h2>
+                <p>Descubra a transformação que espera por você no Beautiful Beauties. De tratamentos capilares
+                    personalizados a nail art moderna, nossa equipe está pronta para realçar sua beleza natural em um
+                    ambiente de conforto e exclusividade.</p>
+
+                <a href="criarAgendamento.html" class="cta-invitation"
+                    style="display: inline-block; text-decoration: none;">Agende seu horário!</a>
+            </div>
+        </div>
+
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="img/img1.jpeg" alt="Ambiente do Salão 1">
+            </div>
+            <div class="slide fade">
+                <img src="img/img2.jpeg" alt="Ambiente do Salão 2">
+            </div>
+            <div class="slide fade">
+                <img src="img/img3.jpeg" alt="Ambiente do Salão 3">
+            </div>
+        </div>
+
+        <div class="service-highlights-container">
+            <h2 class="section-title">Nossos Pilares</h2>
+            <div class="services-grid">
+
+                <div class="service-item">
+                    <div class="service-icon-wrapper">
+                        <img src="img/user-vneck-hair-long.png" alt="Cabelo">
+                    </div>
+                    <h3>Mechas</h3>
+                    <p>Transformação e iluminação com técnicas exclusivas, garantindo a saúde e o brilho dos seus fios.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon-wrapper">
+                        <img src="img/straightener.svg" alt="Unhas">
+                    </div>
+                    <h3>Alisamento</h3>
+                    <p>Fios lisos, sedosos e disciplinados com os melhores tratamentos de alisamento e progressiva do
+                        mercado.</p>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon-wrapper">
+                        <img src="img/scissors.svg" alt="Estética">
+                    </div>
+                    <h3>Cortes</h3>
+                    <p>Cortes modernos e personalizados, pensados para valorizar seu rosto e estilo de vida.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/21999999999" class="whatsapp-float" target="_blank" title="Agende pelo WhatsApp">
+        <img src="img/whatsapp.png" alt="WhatsApp" class="icon-float">
+    </a>
+
+    <footer>
+        <div id="ai-chat-container" class="chat-container hidden">
+            <button id="chat-toggle-btn" class="chat-toggle-btn" title="Falar com a Consultora Virtual">
+                ✨ IA
+            </button>
+
+            <div id="chat-window" class="chat-window hidden">
+                <div class="chat-header">
+                    <h3>Consultora Virtual</h3>
+                    <button id="chat-close-btn" class="close-btn">&times;</button>
+                </div>
+                <div id="chat-messages" class="chat-messages">
+                    <div class="message system-msg">
+                        Olá! Sou a consultora inteligente do Beautiful Beauties. Analisando o seu perfil, como posso
+                        ajudar hoje?
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Digite sua dúvida...">
+                    <button id="chat-send-btn">Enviar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-content">
+            <div class="footer-section contact-info">
+                <h4>Fale Conosco</h4>
+                <p>WhatsApp: (22) 99999-9999</p>
+                <p>Endereço: Rua XXXXXXX, 00</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Navegação</h4>
+                <a href="index.html">Página Principal</a>
+                <a href="agendamentos.html">Agendamentos</a>
+                <a href="perfil.html">Perfil</a>
+            </div>
+            <div class="footer-section social-links">
+                <h4>Siga-nos</h4>
+                <div class="social-icons-footer">
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="img/instagram.png" alt="Instagram" class="footer-icon">
+                    </a>
+                    <a href="https://wa.me/999999999" target="_blank">
+                        <img src="img/whatsapp.png" alt="WhatsApp" class="footer-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="developer-credit">
+                Desenvolvido por: <a href="#" target="_blank">Rayan Duarte Borges</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
