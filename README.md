@@ -36,15 +36,21 @@ O front-end consome a API REST do back-end, que concentra as regras de agendamen
 Pré-requisitos: Node.js e um servidor MySQL configurado para o projeto.
 
 ```bash
-# instalar as dependências do back-end
+# entrar na pasta do back-end e instalar as dependências
 cd salao-backend
 npm install
+
+# criar o arquivo de variáveis de ambiente a partir do exemplo
+cp .env.example .env
+# depois, edite o .env e preencha GEMINI_API_KEY com a sua chave do Google Gemini
 
 # iniciar o servidor da API
 node server.js
 ```
 
-> Observação: o `package.json` do back-end ainda não define um script `start`; por isso o servidor é iniciado diretamente com `node server.js`. As configurações de ambiente (banco de dados e chave da API) devem ser definidas localmente e nunca versionadas.
+> A chave da API do Gemini é lida da variável de ambiente `GEMINI_API_KEY` (arquivo `.env`, carregado com `dotenv`). Nunca escreva a chave diretamente no código nem versione o `.env` — ele já está no `.gitignore`.
+>
+> Observação: o `package.json` do back-end ainda não define um script `start`; por isso o servidor é iniciado diretamente com `node server.js`.
 
 ## Contexto
 
